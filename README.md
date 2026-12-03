@@ -47,5 +47,5 @@ Este material está en constante evolución. Si encuentras errores o tienes suge
 
 ---
 
-**Autor:** Diego Bravo -- egox12
+**Autor:** Diego Bravo -- diegobravov
 **Última actualización:** Mayo 2025
